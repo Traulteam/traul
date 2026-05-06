@@ -18,6 +18,7 @@ import FurnitureTransportVijayawada from "./Pages/FurnitureTransportVijayawada";
 import HouseShiftingVijayawada from "./Pages/HouseShiftingVijayawada";
 import MiniTruckBookingVijayawada from "./Pages/MiniTruckBookingVijayawada";
 import ParcelDeliveryVijayawada from "./Pages/ParcelDeliveryVijayawada";
+import DeleteAccount from "./Pages/DeleteAccount";
 
 function App() {
   return (
@@ -41,6 +42,7 @@ function App() {
                              <Route path="/vijayawada/house-shifting" element={<HouseShiftingVijayawada />} />
                    <Route path="/vijayawada/mini-truck-booking" element={<MiniTruckBookingVijayawada />} />
                    <Route path="/vijayawada/parcel-delivery" element={<ParcelDeliveryVijayawada />} />
+          <Route path="/delete-account" element={<DeleteAccount />} />
         </Routes>
         <Footer />
       </BrowserRouter>

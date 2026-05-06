@@ -25,6 +25,7 @@ function Header() {
     "/vijayawada/house-shifting",
     "/vijayawada/mini-truck-booking",
     "/vijayawada/parcel-delivery",
+    "/delete-account",
   ].includes(location.pathname);
 
   const toggleMenu = useCallback(() => {
