@@ -142,7 +142,7 @@ const ContactPage = () => {
           formData.inquiryType === "enterprise"
             ? "For Enterprise"
             : "For Delivery",
-        to_email: "traulteam@traul.in", // Updated to use your actual email
+        to_email: "traulteam@gmail.com", // Updated to use your actual email
 
         // Alternative variable names that EmailJS commonly uses
         user_name: formData.name,
@@ -252,7 +252,7 @@ const ContactPage = () => {
         </svg>
       ),
       title: "Visit Our Office",
-      content: "Poojitha Waterfront Apartments\nKunchanapalli, India, 52250",
+      content: "Poojitha Waterfront Apartments\nTadepalle, Andhra Pradesh, 522501",
       action: "Get Directions",
       onClick: () =>
         window.open(
@@ -267,9 +267,9 @@ const ContactPage = () => {
         </svg>
       ),
       title: "Mail Us",
-      content: "traulteam@traul.in\nMon-Fri 9AM-6PM EST",
+      content: "traulteam@gmail.com\nMon-Fri 9AM-6PM EST",
       action: "Mail Now",
-      onClick: () => window.open("mailto:traulteam@traul.in", "_blank"),
+      onClick: () => window.open("mailto:traulteam@gmail.com", "_blank"),
     },
   ];
 

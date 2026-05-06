@@ -319,6 +319,20 @@ function TermsCondition() {
                   </div>
                 </div>
               </div>
+
+              {/* Account Deletion */}
+              <div className="border-t border-gray-700 pt-6">
+                <h2 className="text-2xl font-bold text-white mb-4">15. Account Deletion</h2>
+                <p className="text-gray-300 leading-relaxed">
+                  To delete your account, please contact us at{" "}
+                  <a
+                    href="mailto:traulteam@gmail.com"
+                    className="text-orange-400 hover:text-orange-300 font-semibold underline transition-colors"
+                  >
+                    traulteam@gmail.com
+                  </a>
+                </p>
+              </div>
             </div>
           </div>
 
